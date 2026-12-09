@@ -1,0 +1,22 @@
+{
+  "config": {
+    "dataset": "Kaggle - otto-recommender-system (train.jsonl / test.jsonl)",
+    "n_train_sessions": 1000000,
+    "n_train_events": 8212458,
+    "n_eval_sessions": 10000,
+    "train_from_end": true,
+    "topk": 20,
+    "seed": 42
+  },
+  "results": {
+    "baseline_historique_populaires": {"clicks": 0.2497, "carts": 0.3198, "orders": 0.5652, "score": 0.4600},
+    "covisitation_reranking":         {"clicks": 0.4272, "carts": 0.3955, "orders": 0.6348, "score": 0.5423}
+  },
+  "timings_seconds": {
+    "chargement_train": 37.1,
+    "covis_clicks": 23.3,
+    "covis_carts_orders": 21.7,
+    "covis_buy2buy": 1.4,
+    "prediction_evaluation": 0.8
+  }
+}

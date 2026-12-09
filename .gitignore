@@ -1,0 +1,29 @@
+# Données (trop volumineuses pour GitHub)
+data/*
+!data/README.md
+*.jsonl
+*.parquet
+*.zip
+
+# Sorties générées par run.py
+results/metrics_run.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Kaggle
+kaggle.json
+
+# Système / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
